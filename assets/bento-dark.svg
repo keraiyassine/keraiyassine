@@ -1,0 +1,120 @@
+<svg width="860" height="370" viewBox="0 0 860 370" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="idClip">
+      <rect x="32" y="170" width="492" height="3"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes sheenSlide {
+      0% { transform: translateX(-140px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(520px); opacity: 0; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.28; }
+      18% { opacity: 1; }
+      38% { opacity: 0.28; }
+    }
+    .sheen { animation: sheenSlide 7s ease-in-out infinite; }
+    .d1 { animation: dotPulse 6s ease-in-out 0s infinite; }
+    .d2 { animation: dotPulse 6s ease-in-out 2s infinite; }
+    .d3 { animation: dotPulse 6s ease-in-out 4s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sheen, .d1, .d2, .d3 { animation: none; }
+    }
+  </style>
+
+  <!-- ==================== ROW 1, LEFT: IDENTITY (556 x 192) ==================== -->
+  <g>
+    <rect x="0.5" y="0.5" width="555" height="191" rx="14" fill="#12151b" stroke="#232832" stroke-width="1"/>
+    <rect x="1" y="1" width="554" height="190" rx="14" fill="url(#microGrid)"/>
+
+    <text x="32" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.6">ENSIA</text>
+    <text x="524" y="38" text-anchor="end" fill="#636c7a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">@keraiyassine</text>
+
+    <text x="32" y="98" fill="#f3f5f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Yassine Kerai</text>
+
+    <text x="32" y="132" fill="#9aa3b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">AI &amp; Data Science student.</text>
+    <text x="32" y="153" fill="#9aa3b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Working across ML, software engineering, security, and systems.</text>
+
+    <!-- Subtle animated hairline -->
+    <line x1="32" y1="171" x2="524" y2="171" stroke="#1f242e" stroke-width="1"/>
+    <g clip-path="url(#idClip)">
+      <rect class="sheen" x="32" y="170.5" width="120" height="1" fill="url(#sheenGrad)"/>
+    </g>
+  </g>
+
+  <!-- ==================== ROW 1, RIGHT: FOCUS (290 x 192) ==================== -->
+  <g>
+    <g transform="translate(570, 0)">
+      <rect x="0.5" y="0.5" width="289" height="191" rx="14" fill="#12151b" stroke="#232832" stroke-width="1"/>
+      <rect x="1" y="1" width="288" height="190" rx="14" fill="url(#microGrid)"/>
+
+      <text x="26" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.6">FOCUS</text>
+
+      <circle class="d1" cx="29" cy="67.5" r="2.2" fill="#e5e9f0"/>
+      <text x="40" y="72" fill="#eceff4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Machine Learning</text>
+      <text x="264" y="72" text-anchor="end" fill="#6d7685" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Models &amp; Data</text>
+      <line x1="26" y1="90" x2="264" y2="90" stroke="#1e232c" stroke-width="1"/>
+
+      <circle class="d2" cx="29" cy="112.5" r="2.2" fill="#e5e9f0"/>
+      <text x="40" y="117" fill="#eceff4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Security</text>
+      <text x="264" y="117" text-anchor="end" fill="#6d7685" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Hardware &amp; Protocols</text>
+      <line x1="26" y1="135" x2="264" y2="135" stroke="#1e232c" stroke-width="1"/>
+
+      <circle class="d3" cx="29" cy="157.5" r="2.2" fill="#e5e9f0"/>
+      <text x="40" y="162" fill="#eceff4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Software</text>
+      <text x="264" y="162" text-anchor="end" fill="#6d7685" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Mobile &amp; Web</text>
+    </g>
+  </g>
+
+  <!-- ==================== ROW 2: 4-COLUMN EDITORIAL STACK (860 x 164) ==================== -->
+  <g>
+    <g transform="translate(0, 206)">
+      <rect x="0.5" y="0.5" width="859" height="163" rx="14" fill="#12151b" stroke="#232832" stroke-width="1"/>
+
+      <!-- Vertical column dividers -->
+      <line x1="215" y1="24" x2="215" y2="140" stroke="#1e232c" stroke-width="1"/>
+      <line x1="430" y1="24" x2="430" y2="140" stroke="#1e232c" stroke-width="1"/>
+      <line x1="645" y1="24" x2="645" y2="140" stroke="#1e232c" stroke-width="1"/>
+
+      <!-- Column 1: Languages -->
+      <text x="32" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.4">LANGUAGES</text>
+      <text x="32" y="68" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Python</text>
+      <text x="32" y="92" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">C / C++</text>
+      <text x="32" y="116" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Dart · TypeScript</text>
+      <text x="32" y="140" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">SQL</text>
+
+      <!-- Column 2: AI & Data -->
+      <text x="243" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.4">AI &amp; DATA</text>
+      <text x="243" y="68" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">PyTorch</text>
+      <text x="243" y="92" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Scikit-learn</text>
+      <text x="243" y="116" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Pandas · NumPy</text>
+      <text x="243" y="140" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Jupyter</text>
+
+      <!-- Column 3: Web & Mobile -->
+      <text x="458" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.4">APPS &amp; WEB</text>
+      <text x="458" y="68" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Flutter</text>
+      <text x="458" y="92" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Next.js · React</text>
+      <text x="458" y="116" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">PostgreSQL</text>
+      <text x="458" y="140" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Supabase</text>
+
+      <!-- Column 4: Systems -->
+      <text x="673" y="38" fill="#717a88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.4">SYSTEMS</text>
+      <text x="673" y="68" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Linux</text>
+      <text x="673" y="92" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Arduino</text>
+      <text x="673" y="116" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Reverse Engineering</text>
+      <text x="673" y="140" fill="#dce1ea" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Git</text>
+    </g>
+  </g>
+</svg>
